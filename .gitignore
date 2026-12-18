@@ -1,0 +1,10 @@
+.env
+*.session
+*.session-journal
+*.db
+*.db-shm
+*.db-wal
+media/
+.venv/
+venv/
+__pycache__/
